@@ -45,7 +45,7 @@
                 // Bump whenever anything in themes/ changes — browsers cache
                 // those files and a hard refresh doesn't reliably refetch a
                 // dynamic import(), so a new URL is the only guarantee.
-                var VERSION = "2026-10-13b";
+                var VERSION = "2026-12-10";
                 var NOVELTY = {
                     terminal: { module: "/themes/terminal.js" },
                     blueprint: {
@@ -1721,7 +1721,7 @@
                     >
                     <a
                         class="btn"
-                        href="/anthony_rizk_resume_nov2026.pdf"
+                        href="/anthony_rizk_resume_dec2026.pdf"
                         download
                         >PDF</a
                     >
@@ -1739,32 +1739,26 @@
                 <div class="exp-list">
                     <div class="exp-item">
                         <div class="company">
-                            Ninewren
-                            <span class="acq">(ninewren.com)</span>
+                            Career Sabbatical &amp; Independent Engineering
                         </div>
                         <div class="period">Mar 2026 – Present</div>
                         <div class="role">
-                            Founder · Austin, TX
+                            Founder, Ninewren (ninewren.com) · Austin, TX
                         </div>
                         <div class="desc">
                             <ul>
                                 <li>
-                                    Founded Ninewren as an experiment in AI-first
-                                    company building: a one-person studio where
-                                    agents do most of the engineering, design and
-                                    operations
+                                    Architected and built several native iOS
+                                    apps, Cloudflare backend services, and a
+                                    grounded RAG assistant with an MCP endpoint
+                                    via an independent AI-first studio
                                 </li>
                                 <li>
-                                    Agents build and ship two native iOS apps (in
-                                    beta), Cloudflare services, and a RAG assistant
-                                    with an MCP endpoint; I own product,
-                                    architecture and the agent workflows themselves
-                                </li>
-                                <li>
-                                    Bringing what works to a small number of
-                                    consulting engagements: agentic development
-                                    adoption, mobile architecture, and part-time
-                                    staff-level engineering leadership
+                                    Designed end-to-end agentic development
+                                    workflows (Claude Code, Claude API, MCP)
+                                    while retaining direct ownership of product
+                                    direction, system architecture, and code
+                                    quality
                                 </li>
                             </ul>
                         </div>
@@ -1777,34 +1771,36 @@
                         <div class="company">ClassDojo</div>
                         <div class="period">May 2023 – Feb 2026</div>
                         <div class="role">
-                            Staff Software Engineer · San Francisco, CA (Remote)
+                            Staff Software Engineer, iOS · San Francisco, CA (Remote)
                         </div>
                         <div class="desc">
                             <ul>
                                 <li>
-                                    Owned the product engineering strategy for
+                                    Owned product engineering strategy for
                                     parent onboarding and activation; partnered
-                                    with design and data to identify, spec, and
-                                    ship growth bets that drove double-digit
-                                    improvements in activation metrics across
-                                    millions of users
+                                    with design and data to ship growth bets
+                                    driving double-digit activation gains
+                                    across millions of users
                                 </li>
                                 <li>
-                                    Built iOS implementations (SwiftUI) and
-                                    supporting backend services (Node.js) for
-                                    core user-facing features; operated
-                                    full-stack when the problem required it
+                                    Client lead across core product areas
+                                    (story, events, and communities); built
+                                    SwiftUI features and supporting Node.js
+                                    services, and helped drive the codebase
+                                    migration from PromiseKit to Swift
+                                    Concurrency (async/await)
                                 </li>
                                 <li>
-                                    Introduced agentic AI development workflows
-                                    to the team — authored initial Cursor Rules
-                                    and helped transition the team toward
-                                    CLI-based tooling (Claude Code/Codex)
+                                    Drove adoption of agentic AI development
+                                    workflows — authored the team’s initial
+                                    Cursor Rules and led the transition toward
+                                    CLI-based coding agents (Claude Code /
+                                    Codex)
                                 </li>
                             </ul>
                         </div>
                         <div class="tech">
-                            Swift · SwiftUI · Node.js · Claude Code
+                            Swift · SwiftUI · Swift Concurrency · Node.js · Claude Code
                         </div>
                     </div>
 
@@ -1820,11 +1816,13 @@
                         <div class="desc">
                             <ul>
                                 <li>
-                                    Built the real-time plant identification
+                                    Built real-time plant identification
                                     pipeline — ARKit scene capture, YOLO-based
-                                    object detection, and a fine-tuned classifier
-                                    across several hundred species, all running
-                                    on-device with no server round-trip
+                                    object detection, and a fine-tuned
+                                    classifier across several hundred species,
+                                    all running on-device with no server
+                                    round-trip; detection ran asynchronously to
+                                    hold a 60fps live-video target
                                 </li>
                                 <li>
                                     Owned the StoreKit subscription
@@ -1834,39 +1832,51 @@
                                 <li>
                                     Led iOS engineering across all App Store
                                     releases in a small team with highly shared
-                                    ownership across the stack
+                                    ownership across the stack; tightened app
+                                    architecture and moved dependencies to
+                                    Swift Package Manager
                                 </li>
                             </ul>
                         </div>
                         <div class="tech">
-                            Swift · SwiftUI · UIKit · Core ML · Vision Framework · ARKit · StoreKit
+                            Swift · SwiftUI · UIKit · Core ML · Vision Framework · ARKit · StoreKit · Swift Package Manager
                         </div>
                     </div>
 
                     <div class="exp-item">
                         <div class="company">Facebook</div>
-                        <div class="period">Oct 2020 – Jul 2021</div>
+                        <div class="period">Aug 2017 – Sep 2019 &amp; Oct 2020 – Jul 2021</div>
                         <div class="role">
-                            Staff Software Engineer / TLM — Messenger · Austin, TX (Remote)
+                            Staff Software Engineer / TLM, Mobile — Messenger ·
+                            Menlo Park, CA &amp; Austin, TX (Remote)
                         </div>
                         <div class="desc">
                             <ul>
                                 <li>
-                                    Directed the technical roadmap for Messenger
-                                    and Instagram Direct Search clients,
-                                    optimizing search latency and UI
-                                    responsiveness
+                                    Tech lead across multiple workstreams of the
+                                    Messenger "LightSpeed" rewrite — a full
+                                    rebuild of the iOS client that reduced
+                                    codebase and on-device footprint by ~84%,
+                                    including the dual-binary launch-time
+                                    transition
                                 </li>
                                 <li>
-                                    Mentored junior engineers and de-risked
-                                    complex product requirements through
-                                    cross-app architectural planning
+                                    Directed the client-side technical roadmap
+                                    for Messenger and Instagram Direct Search on
+                                    iOS and Android (2020–2021, TLM), optimizing
+                                    in-app search latency, UI responsiveness,
+                                    and cross-app architecture
+                                </li>
+                                <li>
+                                    Lead iOS engineer for Messenger Teens —
+                                    shipped high school networks, emoji, and
+                                    close-friends messaging
                                 </li>
                             </ul>
                         </div>
                         <div class="tech">
-                            Objective-C · Java · C/C++ · SQL · GraphQL · Hack ·
-                            Buck
+                            Objective-C · C/C++ · Java · iOS · GraphQL · SQL ·
+                            Hack · Buck
                         </div>
                     </div>
 
@@ -1880,49 +1890,20 @@
                         <div class="desc">
                             <ul>
                                 <li>
-                                    Supported teams across Google developing
-                                    Android APIs for GMS
+                                    Partnered with teams across Google building
+                                    and shipping Android APIs on Google Mobile
+                                    Services (GMS)
                                 </li>
                                 <li>
                                     Developed and maintained GMS build/test
-                                    infrastructure and data analysis pipelines;
-                                    fixed GMS core bugs
+                                    infrastructure (Blaze) and data analysis
+                                    pipelines used by teams across Google;
+                                    resolved GMS core reliability bugs
                                 </li>
                             </ul>
                         </div>
                         <div class="tech">Android · Java · Flume · Blaze</div>
                     </div>
-
-                    <div class="exp-item">
-                        <div class="company">Facebook</div>
-                        <div class="period">Aug 2017 – Sep 2019</div>
-                        <div class="role">
-                            Staff Software Engineer, iOS — Messenger · Menlo
-                            Park, CA
-                        </div>
-                        <div class="desc">
-                            <ul>
-                                <li>
-                                    Tech lead across multiple workstreams of the
-                                    Messenger "LightSpeed" rewrite — a full
-                                    rebuild of the iOS client that reduced
-                                    codebase and on-device footprint by ~84%,
-                                    within a large cross-functional iOS
-                                    organization
-                                </li>
-                                <li>
-                                    Lead iOS engineer for Messenger Teens — a
-                                    series of bets aimed at growing the teen
-                                    demographic, including high school networks,
-                                    emoji messaging, and close-friends messaging
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="tech">
-                            Objective-C · C/C++ · iOS · Facebook internal frameworks
-                        </div>
-                    </div>
-
                     <div class="exp-item">
                         <div class="company">
                             Cape
